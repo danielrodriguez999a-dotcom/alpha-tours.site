@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "title": "Alpha Tours · Viagens privadas de luxo na Colômbia",
+    "description": "Operador privado de hospitalidade em Bogotá e na Colômbia. Experiências curadas, transporte privado e concierge 24/7 para viajantes que valorizam o detalhe.",
+    "ogAlt": "Alpha Tours — viagens privadas de luxo na Colômbia"
+  },
+  "nav": {
+    "home": "Início",
+    "destinos": "Destinos",
+    "experiencias": "Experiências",
+    "catalogos": "Catálogos",
+    "about": "Sobre",
+    "contacto": "Contato",
+    "cta": "Falar com o concierge",
+    "menu": "Menu",
+    "close": "Fechar"
+  },
+  "common": {
+    "from": "A partir de",
+    "perPerson": "por pessoa",
+    "onRequest": "Tarifa sob consulta",
+    "onRequestShort": "Sob consulta",
+    "whatsapp": "WhatsApp",
+    "reserve": "Consultar pelo WhatsApp",
+    "catalog": "Ver catálogo",
+    "viewMore": "Ver mais",
+    "viewLess": "Ver menos",
+    "hours": "horas",
+    "days": "dias",
+    "duration": "Duração",
+    "schedule": "Horário",
+    "highlights": "Destaques",
+    "all": "Todas",
+    "exploreAll": "Explorar tudo",
+    "discover": "Descobrir",
+    "experiences": "experiências"
+  },
+  "hero": {
+    "eyebrow": "Operador privado de hospitalidade · Colômbia",
+    "title": "A Colômbia, lida como uma história",
+    "subtitle": "Experiências privadas e editoriais em Bogotá, Medellín, Cartagena e no Eixo Cafeeiro. Catorze anos curando viagens para quem valoriza o detalhe.",
+    "ctaPrimary": "Desenhar minha viagem",
+    "ctaSecondary": "Ver experiências",
+    "scroll": "Deslize para descobrir"
+  },
+  "featured": {
+    "eyebrow": "Experiências em destaque",
+    "title": "Uma seleção de assinatura editorial",
+    "desc": "Os roteiros que melhor capturam a nossa maneira de viajar: privados, sem pressa e profundamente colombianos.",
+    "cta": "Ver todas as experiências"
+  },
+  "destinosHome": {
+    "eyebrow": "Destinos",
+    "title": "Seis leituras da Colômbia",
+    "desc": "Da savana andina ao Caribe de corais. Cada destino, uma coleção de experiências curadas.",
+    "cta": "Explorar destinos"
+  },
+  "luxury": {
+    "eyebrow": "Luxury experiences",
+    "title": "O privilégio do privado",
+    "desc": "Para quem viaja sem pressa: iates privados, alta joalheria, programas multicidades e curadoria sob medida.",
+    "cta": "Descobrir o luxo"
+  },
+  "why": {
+    "eyebrow": "Por que a Alpha Tours",
+    "title": "Hospitalidade privada, não turismo de massa",
+    "desc": "Desenhamos cada viagem com uma abordagem editorial, humana e altamente curada.",
+    "items": [
+      { "title": "14 anos de excelência", "text": "Uma trajetória construída sobre confiança, discrição e viajantes que retornam." },
+      { "title": "Concierge 24/7 trilíngue", "text": "Acompanhamento permanente em espanhol, inglês e português, antes e durante a viagem." },
+      { "title": "Privado do início ao fim", "text": "Transporte privado, guias profissionais e roteiros que se ajustam ao seu ritmo." },
+      { "title": "Curadoria editorial", "text": "Roteiros pensados como histórias: elegantes, fluidos e autenticamente locais." }
+    ]
+  },
+  "included": {
+    "eyebrow": "Incluído em cada experiência",
+    "title": "O padrão Alpha Tours",
+    "items": [
+      "Experiência privada com guia profissional",
+      "Transporte privado durante todo o percurso",
+      "Concierge 24/7 (ES / EN / PT)",
+      "Água mineral em garrafa a bordo",
+      "Apólice de seguro para o viajante",
+      "Coordenação de horários e reservas"
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Depoimentos",
+    "title": "O que dizem os nossos viajantes",
+    "items": [
+      { "quote": "Cada detalhe foi pensado. Sentimos que viajávamos com amigos locais, não com uma agência.", "author": "Sophie M.", "origin": "França" },
+      { "quote": "O concierge respondia em minutos e no nosso idioma. Uma logística impecável do início ao fim.", "author": "James R.", "origin": "Estados Unidos" },
+      { "quote": "Bogotá e o Eixo Cafeeiro em um mesmo fio narrativo. Elegante, privado e profundamente colombiano.", "author": "Helena C.", "origin": "Portugal" }
+    ]
+  },
+  "catalogsHome": {
+    "eyebrow": "Catálogos 2026",
+    "title": "Baixe o catálogo operacional",
+    "desc": "Roteiros completos, tarifas e notas operacionais. Disponível para visualizar e baixar.",
+    "cta": "Ver catálogos"
+  },
+  "ctaContact": {
+    "eyebrow": "Vamos desenhar sua viagem",
+    "title": "Sua próxima história na Colômbia começa com uma conversa",
+    "desc": "Conte-nos como gosta de viajar. Nosso concierge responde de forma personalizada, 24/7.",
+    "button": "Escrever ao concierge"
+  },
+  "regions": {
+    "bogota": { "name": "Bogotá", "tagline": "A capital andina, lida com calma" },
+    "sabana": { "name": "Savana & Altiplano", "tagline": "Sal, lagoas sagradas e páramo" },
+    "boyaca": { "name": "Boyacá", "tagline": "O coração colonial da Colômbia" },
+    "medellin": { "name": "Medellín & Antioquia", "tagline": "A cidade reinventada" },
+    "eje": { "name": "Eixo Cafeeiro", "tagline": "Paisagem Cultural Cafeeira da UNESCO" },
+    "cartagena": { "name": "Cartagena & Caribe", "tagline": "Muralhas, mar e herança afro-caribenha" },
+    "programas": { "name": "Programas Multicidades", "tagline": "Toda a Colômbia, em um único fio" }
+  },
+  "categories": {
+    "aventura": { "name": "Aventura", "desc": "Adrenalina, altitude e ar livre" },
+    "lujo": { "name": "Luxo", "desc": "Privado, exclusivo e sob medida" },
+    "cultura": { "name": "Cultura", "desc": "História, arte e memória viva" },
+    "gastronomia": { "name": "Gastronomia", "desc": "Sabores de origem e nova cozinha" },
+    "naturaleza": { "name": "Natureza", "desc": "Páramos, lagoas e bosques de névoa" },
+    "wellness": { "name": "Wellness", "desc": "Pausa, água e desconexão" },
+    "grupos": { "name": "Grupos", "desc": "Experiências para compartilhar" },
+    "corporativo": { "name": "Corporativo", "desc": "Viagens de incentivo e agenda executiva" }
+  },
+  "pageDestinos": {
+    "eyebrow": "Destinos",
+    "title": "A Colômbia, região por região",
+    "intro": "Cada destino reúne uma coleção de experiências privadas com preços e duração do catálogo 2026.",
+    "filterAll": "Todos os destinos"
+  },
+  "pageExperiencias": {
+    "eyebrow": "Experiências",
+    "title": "Viaje pelo tipo de momento que você procura",
+    "intro": "Oito maneiras de ler a Colômbia. Filtre pelo estilo de experiência que deseja viver.",
+    "empty": "Nenhuma experiência nesta categoria por enquanto."
+  },
+  "pageCatalogos": {
+    "eyebrow": "Catálogos",
+    "title": "Catálogo operacional 2026",
+    "intro": "Roteiros dia a dia, tarifas e notas operacionais. Visualize on-line ou baixe o PDF.",
+    "view": "Ver on-line",
+    "download": "Baixar PDF",
+    "langLabel": "Idioma",
+    "es": "Español",
+    "en": "English",
+    "filename": "Catálogo Hotéis 2026"
+  },
+  "pageAbout": {
+    "eyebrow": "Sobre",
+    "title": "14 anos desenhando a Colômbia privada",
+    "lead": "A Alpha Tours Bogotá S.A.S. é um operador privado de hospitalidade. Mais do que tours, criamos roteiros que conectam cultura, gastronomia, natureza e hospitalidade premium.",
+    "story": [
+      "Na Alpha Tours desenhamos experiências privadas na Colômbia com uma abordagem editorial, humana e altamente curada. Cada roteiro é pensado para viajantes que valorizam o detalhe, a autenticidade e o serviço personalizado.",
+      "Operamos em Bogotá, Medellín, Cartagena e no Eixo Cafeeiro com transporte privado, concierge bilíngue e coordenação integral para viajantes individuais, corporativos e parceiros hoteleiros.",
+      "Cada experiência é desenhada para ser lida como uma história: elegante, fluida e profundamente colombiana."
+    ],
+    "valuesTitle": "O que nos define",
+    "values": [
+      { "title": "Confiança", "text": "Catorze anos de operação, RNT 36691 e uma rede de parceiros hoteleiros que nos recomenda." },
+      { "title": "Experiência", "text": "Conhecimento profundo do território, guias profissionais e logística sem atritos." },
+      { "title": "Atenção personalizada", "text": "Um concierge dedicado que desenha, ajusta e acompanha cada viagem sob medida." },
+      { "title": "Turismo premium latino-americano", "text": "Um olhar local com padrões internacionais de hospitalidade e discrição." }
+    ],
+    "statsTitle": "A Alpha Tours em números",
+    "stats": [
+      { "value": "14", "label": "Anos de excelência" },
+      { "value": "56", "label": "Hotéis parceiros" },
+      { "value": "4", "label": "Destinos na Colômbia" },
+      { "value": "3", "label": "Idiomas de concierge" }
+    ]
+  },
+  "pageContacto": {
+    "eyebrow": "Contato",
+    "title": "Vamos falar sobre a sua viagem",
+    "intro": "Escreva para nós pelo WhatsApp ou preencha o formulário. Nosso concierge responde de forma personalizada.",
+    "directTitle": "Concierge 24/7",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "instagramLabel": "Instagram",
+    "formTitle": "Conte-nos o que gostaria de viver",
+    "formNote": "Ao enviar, o WhatsApp abrirá com a sua mensagem pronta para o nosso concierge.",
+    "fields": {
+      "name": "Nome completo",
+      "email": "Email",
+      "dates": "Datas da viagem",
+      "people": "Número de viajantes",
+      "interest": "Experiência de interesse",
+      "interestDefault": "Ainda não definido",
+      "message": "Conte-nos mais"
+    },
+    "submit": "Enviar pelo WhatsApp",
+    "placeholderMessage": "Olá Alpha Tours, gostaria de desenhar uma viagem privada na Colômbia."
+  },
+  "footer": {
+    "tagline": "Operador privado de hospitalidade em Bogotá e na Colômbia.",
+    "exploreTitle": "Explorar",
+    "contactTitle": "Contato",
+    "legalTitle": "Legal",
+    "concierge": "Concierge 24/7",
+    "rights": "Todos os direitos reservados.",
+    "madeIn": "Desenhado em Bogotá, Colômbia."
+  },
+  "tourCard": {
+    "signature": "Assinatura editorial",
+    "program": "Programa"
+  }
+}
